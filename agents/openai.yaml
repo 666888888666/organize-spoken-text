@@ -1,0 +1,4 @@
+interface:
+  display_name: "口述整理"
+  short_description: "轻度整理中文口述原话，保留原意并清理语气词、标点、句子与段落"
+  default_prompt: "使用 $organize-spoken-text 整理下面的口述原话，只做轻度整理，不改写。"
